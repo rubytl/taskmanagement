@@ -86,3 +86,7 @@ This is a responsive React frontend for a simple Task Management System. It supp
 
 - After login successful:
 - The JWT token is added to the `Authorization` header for every request.
+
+### Unit tests
+
+- Run the file **test_run.ps1** with the PowerShell and observe the result.
