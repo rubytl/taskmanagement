@@ -1,5 +1,7 @@
 ## Task Management System
 
+![System Architecture](System_Architecture_Diagram.svg)
+
 ### Docker / containerisation
 
 1. Navigate to the project:
@@ -7,7 +9,7 @@
    - Run the file **build.ps1** with the PowerShell and lets the **Docker** do the works.
 
    - The API will start on `http://localhost:5000`.
-   - The UI Will start on `http://localhost:8080`.
+   - The UI will start on `http://localhost:8080`.
 
 SQLServer database `Tasks` and default user will be created automatically when the API started.
 
