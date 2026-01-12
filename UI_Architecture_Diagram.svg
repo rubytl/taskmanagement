@@ -1,0 +1,94 @@
+<svg width="1000" height="720" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .layer-box { fill: #e8f4f8; stroke: #2c5aa0; stroke-width: 2; rx: 5; }
+      .component-box { fill: #ffffff; stroke: #4a90e2; stroke-width: 1.5; rx: 3; }
+      .api-box { fill: #fff4e6; stroke: #ff9800; stroke-width: 2; rx: 3; }
+      .title-text { font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #1a3d5c; }
+      .component-text { font-family: Arial, sans-serif; font-size: 12px; fill: #333333; }
+      .arrow { stroke: #2c5aa0; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-label { font-family: Arial, sans-serif; font-size: 10px; fill: #2c5aa0; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#2c5aa0" />
+    </marker>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1000" height="720" fill="#f5f5f5"/>
+  
+  <!-- Title -->
+  <text x="500" y="30" text-anchor="middle" class="title-text" font-size="22">Task Management System - UI Architecture</text>
+  
+  <!-- FRONTEND LAYER -->
+  <rect x="50" y="50" width="900" height="620" class="layer-box"/>
+  <text x="500" y="75" text-anchor="middle" class="title-text" font-size="16">FRONTEND (UI LAYER)</text>
+  <text x="500" y="100" text-anchor="middle" class="component-text" font-size="14">React 18 + TypeScript + Vite</text>
+  
+  <!-- Pages Layer -->
+  <rect x="80" y="130" width="200" height="120" class="component-box"/>
+  <text x="180" y="150" text-anchor="middle" class="component-text" font-weight="bold">Pages Layer</text>
+  <text x="100" y="175" class="component-text">• LoginPage</text>
+  <text x="100" y="195" class="component-text">• TaskPage</text>
+  <text x="100" y="230" class="component-text"></text>
+  
+  <!-- Components Layer -->
+  <rect x="320" y="130" width="200" height="180" class="component-box"/>
+  <text x="420" y="150" text-anchor="middle" class="component-text" font-weight="bold">Components</text>
+  <text x="340" y="175" class="component-text">• TaskList</text>
+  <text x="340" y="195" class="component-text">• TaskGrid (Kendo Grid)</text>
+  <text x="340" y="215" class="component-text">• TaskFilters</text>
+  <text x="340" y="235" class="component-text">• TaskPriority</text>
+  <text x="340" y="255" class="component-text">• Shared Components</text>
+  <text x="340" y="290" class="component-text"></text>
+  
+  <!-- State Management Layer -->
+  <rect x="560" y="130" width="200" height="120" class="component-box"/>
+  <text x="660" y="150" text-anchor="middle" class="component-text" font-weight="bold">State Management</text>
+  <text x="580" y="175" class="component-text">• AuthContext</text>
+  <text x="580" y="195" class="component-text">• TaskContext</text>
+  <text x="580" y="230" class="component-text"></text>
+  
+  <!-- Arrows from layers to API Client -->
+  <line x1="180" y1="250" x2="500" y2="320" class="arrow"/>
+  <line x1="420" y1="310" x2="500" y2="320" class="arrow"/>
+  <line x1="660" y1="250" x2="500" y2="320" class="arrow"/>
+  
+  <!-- API Client Layer -->
+  <rect x="300" y="320" width="400" height="180" class="api-box"/>
+  <text x="500" y="345" text-anchor="middle" class="component-text" font-weight="bold" font-size="14">API Client Layer</text>
+  
+  <rect x="320" y="360" width="160" height="120" class="component-box"/>
+  <text x="400" y="380" text-anchor="middle" class="component-text" font-weight="bold">API Clients</text>
+  <text x="340" y="405" class="component-text">• taskApi.ts</text>
+  <text x="340" y="425" class="component-text">• authApi.ts</text>
+  <text x="340" y="445" class="component-text">• HTTP Methods</text>
+  <text x="340" y="465" class="component-text">• API Endpoints</text>
+  
+  <rect x="520" y="360" width="160" height="120" class="component-box"/>
+  <text x="600" y="380" text-anchor="middle" class="component-text" font-weight="bold">Token Management</text>
+  <text x="540" y="405" class="component-text">• tokenStore.ts</text>
+  <text x="540" y="425" class="component-text">• Axios Interceptors</text>
+  <text x="540" y="445" class="component-text">• JWT Token</text>
+  <text x="540" y="465" class="component-text">• Auto Header Injection</text>
+  
+  <!-- Arrow from API Client to Backend -->
+  <line x1="500" y1="500" x2="500" y2="550" class="arrow"/>
+  <text x="510" y="525" class="arrow-label">HTTP/REST (Bearer Token)</text>
+  
+  <!-- Backend API (simplified) -->
+  <rect x="200" y="550" width="600" height="80" class="component-box" fill="#e1bee7" stroke="#9c27b0"/>
+  <text x="500" y="575" text-anchor="middle" class="title-text" font-size="14">Backend API</text>
+  <text x="500" y="600" text-anchor="middle" class="component-text">.NET Core Web API</text>
+  <text x="500" y="620" text-anchor="middle" class="component-text">REST Endpoints</text>
+  
+  <!-- Technology Stack Box -->
+  <rect x="50" y="620" width="900" height="50" class="component-box" fill="#f0f0f0"/>
+  <text x="500" y="670" text-anchor="middle" class="component-text" font-weight="bold" font-size="13">Technology Stack</text>
+  <text x="150" y="690" text-anchor="middle" class="component-text" font-size="11">React 18</text>
+  <text x="300" y="690" text-anchor="middle" class="component-text" font-size="11">TypeScript</text>
+  <text x="450" y="690" text-anchor="middle" class="component-text" font-size="11">Vite</text>
+  <text x="600" y="690" text-anchor="middle" class="component-text" font-size="11">Context API</text>
+  <text x="750" y="690" text-anchor="middle" class="component-text" font-size="11">Axios</text>
+  <text x="850" y="690" text-anchor="middle" class="component-text" font-size="11">JWT</text>
+</svg>

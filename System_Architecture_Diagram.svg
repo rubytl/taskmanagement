@@ -1,0 +1,128 @@
+<svg width="1000" height="1400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .layer-box { fill: #e8f4f8; stroke: #2c5aa0; stroke-width: 2; rx: 5; }
+      .component-box { fill: #ffffff; stroke: #4a90e2; stroke-width: 1.5; rx: 3; }
+      .gateway-box { fill: #fff4e6; stroke: #ff9800; stroke-width: 2; rx: 5; }
+      .title-text { font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #1a3d5c; }
+      .component-text { font-family: Arial, sans-serif; font-size: 12px; fill: #333333; }
+      .arrow { stroke: #2c5aa0; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-label { font-family: Arial, sans-serif; font-size: 10px; fill: #2c5aa0; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#2c5aa0" />
+    </marker>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1000" height="1400" fill="#f5f5f5"/>
+  
+  <!-- Title -->
+  <text x="500" y="30" text-anchor="middle" class="title-text" font-size="22">Task Management System - Architecture</text>
+  
+  <!-- FRONTEND LAYER -->
+  <rect x="50" y="50" width="900" height="120" class="layer-box"/>
+  <text x="500" y="75" text-anchor="middle" class="title-text" font-size="16">FRONTEND LAYER</text>
+  <text x="500" y="100" text-anchor="middle" class="component-text" font-size="14">React 18 + TypeScript + Vite</text>
+  <text x="200" y="125" text-anchor="middle" class="component-text">• SPA Application</text>
+  <text x="500" y="125" text-anchor="middle" class="component-text">• HTTP Client (Axios)</text>
+  <text x="800" y="125" text-anchor="middle" class="component-text">• JWT Token Storage</text>
+  
+  <!-- Arrow from Frontend to Gateway -->
+  <line x1="500" y1="170" x2="500" y2="220" class="arrow"/>
+  <text x="510" y="195" class="arrow-label">HTTP/REST (JWT Bearer Token)</text>
+  
+  <!-- API GATEWAY LAYER -->
+  <rect x="50" y="220" width="900" height="200" class="gateway-box"/>
+  <text x="500" y="245" text-anchor="middle" class="title-text" font-size="16">API GATEWAY LAYER</text>
+  <text x="500" y="270" text-anchor="middle" class="component-text" font-size="14">Authentication &amp; Authorization</text>
+  
+  <rect x="150" y="290" width="300" height="110" class="component-box"/>
+  <text x="300" y="310" text-anchor="middle" class="component-text" font-weight="bold">JWT Authentication</text>
+  <text x="170" y="335" class="component-text">• Token Validation</text>
+  <text x="170" y="355" class="component-text">• Expiration Check</text>
+  <text x="170" y="375" class="component-text">• Signature Verification</text>
+  <text x="170" y="395" class="component-text">• Issuer/Audience Validation</text>
+  
+  <rect x="550" y="290" width="300" height="110" class="component-box"/>
+  <text x="700" y="310" text-anchor="middle" class="component-text" font-weight="bold">Authorization</text>
+  <text x="570" y="335" class="component-text">• [Authorize] Attribute</text>
+  <text x="570" y="355" class="component-text">• Role-based Access</text>
+  <text x="570" y="375" class="component-text">• Request Filtering</text>
+  <text x="570" y="395" class="component-text">• CORS Configuration</text>
+  
+  <!-- Arrow from Gateway to Backend -->
+  <line x1="500" y1="420" x2="500" y2="470" class="arrow"/>
+  <text x="510" y="445" class="arrow-label">Authenticated Requests</text>
+  
+  <!-- BACKEND LAYER -->
+  <rect x="50" y="470" width="900" height="900" class="layer-box"/>
+  <text x="500" y="495" text-anchor="middle" class="title-text" font-size="16">BACKEND - CLEAN ARCHITECTURE</text>
+  <text x="500" y="520" text-anchor="middle" class="component-text" font-size="14">.NET Core Web API</text>
+  
+  <!-- PRESENTATION LAYER -->
+  <rect x="100" y="550" width="800" height="120" class="component-box" fill="#fff4e6" stroke="#ff9800"/>
+  <text x="500" y="575" text-anchor="middle" class="title-text" font-size="14">PRESENTATION LAYER - TaskManagement.API</text>
+  <text x="250" y="600" text-anchor="middle" class="component-text">• REST Controllers</text>
+  <text x="500" y="600" text-anchor="middle" class="component-text">• Request/Response Models</text>
+  <text x="750" y="600" text-anchor="middle" class="component-text">• Input Validation</text>
+  <text x="250" y="625" text-anchor="middle" class="component-text">• HTTP Status Codes</text>
+  <text x="500" y="625" text-anchor="middle" class="component-text">• Error Handling</text>
+  
+  <!-- Arrow from Presentation to Business -->
+  <line x1="500" y1="670" x2="500" y2="720" class="arrow"/>
+  <text x="510" y="695" class="arrow-label">Uses</text>
+  
+  <!-- BUSINESS LAYER -->
+  <rect x="100" y="720" width="800" height="120" class="component-box" fill="#e8f5e9" stroke="#4caf50"/>
+  <text x="500" y="745" text-anchor="middle" class="title-text" font-size="14">BUSINESS/APPLICATION LAYER - TaskManagement.Manager</text>
+  <text x="250" y="770" text-anchor="middle" class="component-text">• Business Logic</text>
+  <text x="500" y="770" text-anchor="middle" class="component-text">• Domain Rules</text>
+  <text x="750" y="770" text-anchor="middle" class="component-text">• Validation</text>
+  <text x="250" y="795" text-anchor="middle" class="component-text">• Orchestration</text>
+  <text x="500" y="795" text-anchor="middle" class="component-text">• Transaction Management</text>
+  
+  <!-- Arrow from Business to Domain -->
+  <line x1="500" y1="840" x2="500" y2="890" class="arrow"/>
+  <text x="510" y="865" class="arrow-label">Uses</text>
+  
+  <!-- DOMAIN LAYER -->
+  <rect x="100" y="890" width="800" height="120" class="component-box" fill="#fff3e0" stroke="#ff9800"/>
+  <text x="500" y="915" text-anchor="middle" class="title-text" font-size="14">DOMAIN/COMMON LAYER - TaskManagement.Common</text>
+  <text x="200" y="940" text-anchor="middle" class="component-text">• Domain Models</text>
+  <text x="400" y="940" text-anchor="middle" class="component-text">• DTOs</text>
+  <text x="600" y="940" text-anchor="middle" class="component-text">• UnitOfWork Pattern</text>
+  <text x="800" y="940" text-anchor="middle" class="component-text">• Repository Interfaces</text>
+  <text x="300" y="965" text-anchor="middle" class="component-text">• Shared Utilities</text>
+  <text x="700" y="965" text-anchor="middle" class="component-text">• Helpers</text>
+  
+  <!-- Arrow from Domain to Infrastructure -->
+  <line x1="500" y1="1010" x2="500" y2="1060" class="arrow"/>
+  <text x="510" y="1035" class="arrow-label">Uses</text>
+  
+  <!-- INFRASTRUCTURE LAYER -->
+  <rect x="100" y="1060" width="800" height="120" class="component-box" fill="#fce4ec" stroke="#e91e63"/>
+  <text x="500" y="1085" text-anchor="middle" class="title-text" font-size="14">INFRASTRUCTURE/DATA LAYER - TaskManagement.Data</text>
+  <text x="200" y="1110" text-anchor="middle" class="component-text">• Entity Framework</text>
+  <text x="400" y="1110" text-anchor="middle" class="component-text">• DbContext</text>
+  <text x="600" y="1110" text-anchor="middle" class="component-text">• Entity Models</text>
+  <text x="800" y="1110" text-anchor="middle" class="component-text">• Repositories</text>
+  <text x="300" y="1135" text-anchor="middle" class="component-text">• Database Migrations</text>
+  <text x="700" y="1135" text-anchor="middle" class="component-text">• Data Access</text>
+  
+  <!-- Arrow from Infrastructure to Database -->
+  <line x1="500" y1="1180" x2="500" y2="1230" class="arrow"/>
+  <text x="510" y="1205" class="arrow-label">Uses</text>
+  
+  <!-- DATABASE -->
+  <rect x="200" y="1230" width="600" height="100" class="component-box" fill="#e1bee7" stroke="#9c27b0"/>
+  <text x="500" y="1255" text-anchor="middle" class="title-text" font-size="14">DATABASE - SQL Server</text>
+  <text x="300" y="1280" text-anchor="middle" class="component-text">• Tasks Table</text>
+  <text x="500" y="1280" text-anchor="middle" class="component-text">• Users Table</text>
+  <text x="700" y="1280" text-anchor="middle" class="component-text">• Relational Data</text>
+  
+  <!-- Legend -->
+  <rect x="50" y="1350" width="900" height="40" fill="#ffffff" stroke="#cccccc"/>
+  <text x="70" y="1370" class="component-text" font-size="11" font-weight="bold">Clean Architecture Principles:</text>
+  <text x="70" y="1385" class="component-text" font-size="10">Dependencies flow inward. Inner layers are independent of outer layers. Business logic is framework-agnostic.</text>
+</svg>
